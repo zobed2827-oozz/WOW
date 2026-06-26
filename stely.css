@@ -1,0 +1,74 @@
+*{
+   box-sizing: border-box;
+   padding: 0%;
+   margin: 0;
+
+}
+body{
+    background-color: aliceblue;
+}
+header{
+    display: flex;
+    background-color: coral;
+    padding: 10px;
+    color: #fff;
+}
+.navbar{
+    display: flex;
+    list-style: none;
+    margin-top: 9px;
+    margin-left: 18em;
+    gap: 15em;
+}
+.navbar ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    
+}
+.navbar ul li a{
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.hero{
+    margin-top: 10em;
+    text-align: center;
+}
+.text{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+h2{
+    font-size: 50px;
+    
+}
+p{
+    font-size: 20px;
+}
+.btn{
+    color: #fff;
+    background-color: rgb(25, 199, 238);
+    width: 10em;
+    border: none;
+    font-size: 16px;
+    border-radius: 3px;
+    font-weight: bold;
+    padding: 15px;
+}
+.text-container{
+    margin-top: 5em;
+    
+}
+.container{
+    display: flex;
+    justify-content: center;
+    gap: 7px;
+}
+.card{
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
